@@ -1,0 +1,7 @@
+<odoo>
+  <template id="report_saleorder_fx" inherit_id="sale.report_saleorder_document">
+    <xpath expr="//div[@id='informations']" position="inside">
+      <div class="fx-report-ref"><span t-esc="doc.name"/></div>
+    </xpath>
+  </template>
+</odoo>
