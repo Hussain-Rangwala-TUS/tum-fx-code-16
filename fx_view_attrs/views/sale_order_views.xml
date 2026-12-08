@@ -3,11 +3,11 @@
     <field name="name">sale.order.tree.fx</field>
     <field name="model">sale.order</field>
     <field name="arch" type="xml">
-      <tree string="FX Orders">
+      <list string="FX Orders">
         <field name="name"/>
-        <field name="note" attrs="{'invisible': [('state', '=', 'done')]}"/>
-        <button name="action_confirm" states="draft,sent" type="object"/>
-      </tree>
+        <field name="note" invisible="(state == 'done')"/>
+        <button name="action_confirm" type="object" invisible="(state not in ('draft', 'sent'))"/>
+      </list>
     </field>
   </record>
 </odoo>
